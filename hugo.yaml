@@ -16,8 +16,8 @@ caches:
     dir: :cacheDir/images
 
 params:
-  # basepath for favicon
-  favicon: "https://fehmer.info"
+  # basepath for favicon (local copy in static/assets/icons)
+  favicon: "/assets/icons"
   links:
     - href: "mailto:keebs//at//fehmer//dot/info"
       title: "send a mail"
